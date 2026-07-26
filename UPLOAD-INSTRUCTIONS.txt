@@ -1,0 +1,33 @@
+CHINA VIDEO PRODUCTION — ROOT-ONLY UPLOAD
+
+1. Download and unzip this package on your computer.
+2. Open the extracted folder.
+3. Select every file inside the folder.
+4. In GitHub, click Add file > Upload files.
+5. Drag all files together into the repository root.
+6. Do not upload the ZIP file itself.
+7. Commit changes.
+8. Import the repository into Vercel or wait for automatic redeployment.
+
+Suggested repository/project name:
+china-video-production
+
+Suggested GitHub description:
+China video production, bilingual crews and production support for international film, corporate and commercial projects.
+
+Vercel settings:
+- Framework Preset: Other
+- Root Directory: ./
+- Build Command: empty
+- Output Directory: empty
+
+The files assume this domain:
+https://china-video-production.vercel.app
+
+If Vercel assigns a different domain, replace that URL in:
+- all HTML files
+- robots.txt
+- sitemap.xml
+
+All CTA buttons link to:
+https://www.shootinchina.com/
